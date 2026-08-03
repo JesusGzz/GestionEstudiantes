@@ -52,4 +52,23 @@ public class Estudiante {
         }
     }
 
+    public String getNombre() {
+            return nombre;
+        }
+
+        public String getMatricula() {
+            return matricula;
+        }
+
+        public int getEdad() {
+            return edad;
+        }
+
+        public double getCalificacion1() {
+            return calificacion1;
+        }
+
+        public double getCalificacion2() {
+            return calificacion2;
+        }
 }
